@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 LightningOS
+     SPDX-License-Identifier: Apache-2.0
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="17dp"
+    android:height="13.22dp"
+    android:viewportWidth="18"
+    android:viewportHeight="14">
+    <path
+        android:pathData="M9 10h0a1.4 1.4 0 0 1 1.4 1.4v0.2a1.4 1.4 0 0 1 -1.4 1.4h0a1.4 1.4 0 0 1 -1.4 -1.4v-0.2a1.4 1.4 0 0 1 1.4 -1.4Z"
+        android:fillColor="#FFFFFFFF" />
+    <path
+        android:pathData="M5.25 13V10.25Q5.25 8 9 8Q12.75 8 12.75 10.25V13"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeAlpha="0.3" />
+    <path
+        android:pathData="M2.93 13V8.54Q2.93 4.9 9 4.9Q15.07 4.9 15.07 8.54V13"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeAlpha="0.3" />
+    <path
+        android:pathData="M0.68 13V6.89Q0.68 1.9 9 1.9Q17.32 1.9 17.32 6.89V13"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeAlpha="0.3" />
+</vector>
