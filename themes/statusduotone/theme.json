@@ -1,0 +1,10 @@
+{
+    "type": "status",
+    "name": "Duotone",
+    "summary": "Two tones inside each level.",
+    "version": 1,
+    "items": [
+        "signalduotone",
+        "wifiduotone"
+    ]
+}

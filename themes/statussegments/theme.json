@@ -1,0 +1,10 @@
+{
+    "type": "status",
+    "name": "Segments",
+    "summary": "LED blocks and dashes.",
+    "version": 1,
+    "items": [
+        "signalsegments",
+        "wifisegments"
+    ]
+}

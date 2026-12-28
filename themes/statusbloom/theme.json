@@ -1,0 +1,10 @@
+{
+    "type": "status",
+    "name": "Bloom",
+    "summary": "Clover signal with Petals Wi-Fi.",
+    "version": 1,
+    "items": [
+        "signalclover",
+        "wifipetals"
+    ]
+}

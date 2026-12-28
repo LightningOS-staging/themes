@@ -1,0 +1,10 @@
+{
+    "type": "status",
+    "name": "Liquid",
+    "summary": "Tank signal with Drop Fill Wi-Fi.",
+    "version": 1,
+    "items": [
+        "signaltank",
+        "wifidropfill"
+    ]
+}

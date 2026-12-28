@@ -1,0 +1,10 @@
+{
+    "type": "status",
+    "name": "Marker",
+    "summary": "The current level stands out.",
+    "version": 1,
+    "items": [
+        "signalmarker",
+        "wifimarker"
+    ]
+}

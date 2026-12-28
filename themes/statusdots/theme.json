@@ -1,0 +1,10 @@
+{
+    "type": "status",
+    "name": "Dots",
+    "summary": "Built only from dots.",
+    "version": 1,
+    "items": [
+        "signaldots",
+        "wifidots"
+    ]
+}

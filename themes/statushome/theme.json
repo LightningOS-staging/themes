@@ -1,0 +1,10 @@
+{
+    "type": "status",
+    "name": "Home",
+    "summary": "Bricks signal with Home Wi-Fi.",
+    "version": 1,
+    "items": [
+        "signalbricks",
+        "wifihome"
+    ]
+}

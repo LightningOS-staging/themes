@@ -1,0 +1,10 @@
+{
+    "type": "status",
+    "name": "Hollow",
+    "summary": "Unlit levels are empty outlines.",
+    "version": 1,
+    "items": [
+        "signalhollow",
+        "wifihollow"
+    ]
+}

@@ -1,0 +1,10 @@
+{
+    "type": "status",
+    "name": "Orbit",
+    "summary": "Orbit signal with Comet Wi-Fi.",
+    "version": 1,
+    "items": [
+        "signalorbit",
+        "wificomet"
+    ]
+}

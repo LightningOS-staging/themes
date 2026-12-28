@@ -1,0 +1,10 @@
+{
+    "type": "status",
+    "name": "Crown",
+    "summary": "Detached round heads.",
+    "version": 1,
+    "items": [
+        "signalcrown",
+        "wificrown"
+    ]
+}

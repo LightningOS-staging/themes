@@ -1,0 +1,10 @@
+{
+    "type": "status",
+    "name": "Notch",
+    "summary": "V-cut tops, parted arcs.",
+    "version": 1,
+    "items": [
+        "signalnotch",
+        "wifinotch"
+    ]
+}

@@ -1,0 +1,10 @@
+{
+    "type": "status",
+    "name": "Frame",
+    "summary": "Square-cornered brackets.",
+    "version": 1,
+    "items": [
+        "signalframe",
+        "wififrame"
+    ]
+}

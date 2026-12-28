@@ -1,0 +1,10 @@
+{
+    "type": "status",
+    "name": "Gauge",
+    "summary": "Dial signal with Needle Wi-Fi.",
+    "version": 1,
+    "items": [
+        "signaldial",
+        "wifineedle"
+    ]
+}

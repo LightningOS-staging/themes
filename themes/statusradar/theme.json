@@ -1,0 +1,10 @@
+{
+    "type": "status",
+    "name": "Radar",
+    "summary": "Ring signal with Radar Wi-Fi.",
+    "version": 1,
+    "items": [
+        "signalring",
+        "wifiradar"
+    ]
+}

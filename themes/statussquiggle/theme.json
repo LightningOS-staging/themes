@@ -1,0 +1,10 @@
+{
+    "type": "status",
+    "name": "Squiggle",
+    "summary": "Wavy lines.",
+    "version": 1,
+    "items": [
+        "signalsquiggle",
+        "wifisquiggle"
+    ]
+}

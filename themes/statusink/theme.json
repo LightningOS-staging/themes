@@ -1,0 +1,10 @@
+{
+    "type": "status",
+    "name": "Ink",
+    "summary": "Tapered brush strokes.",
+    "version": 1,
+    "items": [
+        "signalink",
+        "wifiink"
+    ]
+}

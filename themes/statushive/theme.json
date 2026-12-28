@@ -1,0 +1,10 @@
+{
+    "type": "status",
+    "name": "Hive",
+    "summary": "Hexagons and angular arcs.",
+    "version": 1,
+    "items": [
+        "signalhive",
+        "wifihive"
+    ]
+}
