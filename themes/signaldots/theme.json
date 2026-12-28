@@ -1,0 +1,6 @@
+{
+    "type": "signal",
+    "name": "Dots",
+    "summary": "Built only from dots.",
+    "version": 1
+}

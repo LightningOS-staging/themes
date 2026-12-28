@@ -1,0 +1,6 @@
+{
+    "type": "signal",
+    "name": "Segments",
+    "summary": "LED blocks and dashes.",
+    "version": 1
+}

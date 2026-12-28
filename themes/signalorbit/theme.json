@@ -1,0 +1,6 @@
+{
+    "type": "signal",
+    "name": "Orbit",
+    "summary": "Dots climbing an arc.",
+    "version": 1
+}

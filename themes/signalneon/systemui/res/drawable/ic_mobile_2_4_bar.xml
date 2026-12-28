@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 LightningOS
+     SPDX-License-Identifier: Apache-2.0
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="17dp"
+    android:height="13.22dp"
+    android:viewportWidth="18"
+    android:viewportHeight="14">
+    <path
+        android:pathData="M3 8.7h0a1.7 1.7 0 0 1 1.7 1.7v1.2a1.7 1.7 0 0 1 -1.7 1.7h0a1.7 1.7 0 0 1 -1.7 -1.7v-1.2a1.7 1.7 0 0 1 1.7 -1.7Z"
+        android:fillColor="#FFFFFFFF"
+        android:fillAlpha="0.35" />
+    <path
+        android:pathData="M3 9.8h0a0.6 0.6 0 0 1 0.6 0.6v1.2a0.6 0.6 0 0 1 -0.6 0.6h0a0.6 0.6 0 0 1 -0.6 -0.6v-1.2a0.6 0.6 0 0 1 0.6 -0.6Z"
+        android:fillColor="#FFFFFFFF" />
+    <path
+        android:pathData="M7 5.7h0a1.7 1.7 0 0 1 1.7 1.7v4.2a1.7 1.7 0 0 1 -1.7 1.7h0a1.7 1.7 0 0 1 -1.7 -1.7v-4.2a1.7 1.7 0 0 1 1.7 -1.7Z"
+        android:fillColor="#FFFFFFFF"
+        android:fillAlpha="0.35" />
+    <path
+        android:pathData="M7 6.8h0a0.6 0.6 0 0 1 0.6 0.6v4.2a0.6 0.6 0 0 1 -0.6 0.6h0a0.6 0.6 0 0 1 -0.6 -0.6v-4.2a0.6 0.6 0 0 1 0.6 -0.6Z"
+        android:fillColor="#FFFFFFFF" />
+    <path
+        android:pathData="M11 3.2h0a1.7 1.7 0 0 1 1.7 1.7v6.7a1.7 1.7 0 0 1 -1.7 1.7h0a1.7 1.7 0 0 1 -1.7 -1.7v-6.7a1.7 1.7 0 0 1 1.7 -1.7Z"
+        android:fillColor="#FFFFFFFF"
+        android:fillAlpha="0.1" />
+    <path
+        android:pathData="M11 4.3h0a0.6 0.6 0 0 1 0.6 0.6v6.7a0.6 0.6 0 0 1 -0.6 0.6h0a0.6 0.6 0 0 1 -0.6 -0.6v-6.7a0.6 0.6 0 0 1 0.6 -0.6Z"
+        android:fillColor="#FFFFFFFF"
+        android:fillAlpha="0.3" />
+    <path
+        android:pathData="M15 0.7h0a1.7 1.7 0 0 1 1.7 1.7v9.2a1.7 1.7 0 0 1 -1.7 1.7h0a1.7 1.7 0 0 1 -1.7 -1.7v-9.2a1.7 1.7 0 0 1 1.7 -1.7Z"
+        android:fillColor="#FFFFFFFF"
+        android:fillAlpha="0.1" />
+    <path
+        android:pathData="M15 1.8h0a0.6 0.6 0 0 1 0.6 0.6v9.2a0.6 0.6 0 0 1 -0.6 0.6h0a0.6 0.6 0 0 1 -0.6 -0.6v-9.2a0.6 0.6 0 0 1 0.6 -0.6Z"
+        android:fillColor="#FFFFFFFF"
+        android:fillAlpha="0.3" />
+</vector>

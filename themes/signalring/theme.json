@@ -1,0 +1,6 @@
+{
+    "type": "signal",
+    "name": "Ring",
+    "summary": "Quarter ring.",
+    "version": 1
+}

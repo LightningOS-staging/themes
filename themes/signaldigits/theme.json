@@ -1,0 +1,6 @@
+{
+    "type": "signal",
+    "name": "Digits",
+    "summary": "Level as a number.",
+    "version": 1
+}

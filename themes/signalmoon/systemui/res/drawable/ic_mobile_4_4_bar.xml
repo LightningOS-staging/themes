@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 LightningOS
+     SPDX-License-Identifier: Apache-2.0
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="17dp"
+    android:height="13.22dp"
+    android:viewportWidth="18"
+    android:viewportHeight="14">
+    <path
+        android:pathData="M10.5 .8A6.3 6.3 0 1 0 15.8 10.2A5.4 5.4 0 0 1 10.5 .8Z"
+        android:fillColor="#FFFFFFFF"
+        android:fillAlpha="0.3" />
+    <group>
+        <clip-path android:pathData="M0 0.8h18v13.2h-18Z" />
+        <path
+            android:pathData="M10.5 .8A6.3 6.3 0 1 0 15.8 10.2A5.4 5.4 0 0 1 10.5 .8Z"
+            android:fillColor="#FFFFFFFF" />
+    </group>
+</vector>

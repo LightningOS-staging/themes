@@ -1,0 +1,6 @@
+{
+    "type": "signal",
+    "name": "Volt",
+    "summary": "Bolt filling up.",
+    "version": 1
+}

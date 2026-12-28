@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 LightningOS
+     SPDX-License-Identifier: Apache-2.0
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="17dp"
+    android:height="13.22dp"
+    android:viewportWidth="18"
+    android:viewportHeight="14">
+    <group android:rotation="0" android:pivotX="9" android:pivotY="7">
+        <path
+            android:pathData="M9.4 6.6C8.2 2.4 9.6 .6 12 .8C14.4 1 15.8 2.4 15.4 4.2C14.9 6.4 12.6 7 9.4 6.6Z"
+            android:fillColor="#FFFFFFFF" />
+    </group>
+    <group android:rotation="90" android:pivotX="9" android:pivotY="7">
+        <path
+            android:pathData="M9.4 6.6C8.2 2.4 9.6 .6 12 .8C14.4 1 15.8 2.4 15.4 4.2C14.9 6.4 12.6 7 9.4 6.6Z"
+            android:fillColor="#FFFFFFFF" />
+    </group>
+    <group android:rotation="180" android:pivotX="9" android:pivotY="7">
+        <path
+            android:pathData="M9.4 6.6C8.2 2.4 9.6 .6 12 .8C14.4 1 15.8 2.4 15.4 4.2C14.9 6.4 12.6 7 9.4 6.6Z"
+            android:fillColor="#FFFFFFFF"
+            android:fillAlpha="0.3" />
+    </group>
+    <group android:rotation="270" android:pivotX="9" android:pivotY="7">
+        <path
+            android:pathData="M9.4 6.6C8.2 2.4 9.6 .6 12 .8C14.4 1 15.8 2.4 15.4 4.2C14.9 6.4 12.6 7 9.4 6.6Z"
+            android:fillColor="#FFFFFFFF"
+            android:fillAlpha="0.3" />
+    </group>
+</vector>

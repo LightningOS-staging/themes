@@ -1,0 +1,6 @@
+{
+    "type": "signal",
+    "name": "Shield",
+    "summary": "Shield filling up.",
+    "version": 1
+}

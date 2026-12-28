@@ -1,0 +1,6 @@
+{
+    "type": "signal",
+    "name": "Tank",
+    "summary": "Disc filling up.",
+    "version": 1
+}

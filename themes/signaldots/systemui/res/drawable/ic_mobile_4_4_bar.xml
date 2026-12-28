@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 LightningOS
+     SPDX-License-Identifier: Apache-2.0
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="17dp"
+    android:height="13.22dp"
+    android:viewportWidth="18"
+    android:viewportHeight="14">
+    <path
+        android:pathData="M1.65 11.7a1.35 1.35 0 1 0 2.7 0a1.35 1.35 0 1 0 -2.7 0Z"
+        android:fillColor="#FFFFFFFF" />
+    <path
+        android:pathData="M5.65 11.7a1.35 1.35 0 1 0 2.7 0a1.35 1.35 0 1 0 -2.7 0Z"
+        android:fillColor="#FFFFFFFF" />
+    <path
+        android:pathData="M5.65 8.4a1.35 1.35 0 1 0 2.7 0a1.35 1.35 0 1 0 -2.7 0Z"
+        android:fillColor="#FFFFFFFF" />
+    <path
+        android:pathData="M9.65 11.7a1.35 1.35 0 1 0 2.7 0a1.35 1.35 0 1 0 -2.7 0Z"
+        android:fillColor="#FFFFFFFF" />
+    <path
+        android:pathData="M9.65 8.4a1.35 1.35 0 1 0 2.7 0a1.35 1.35 0 1 0 -2.7 0Z"
+        android:fillColor="#FFFFFFFF" />
+    <path
+        android:pathData="M9.65 5.1a1.35 1.35 0 1 0 2.7 0a1.35 1.35 0 1 0 -2.7 0Z"
+        android:fillColor="#FFFFFFFF" />
+    <path
+        android:pathData="M13.65 11.7a1.35 1.35 0 1 0 2.7 0a1.35 1.35 0 1 0 -2.7 0Z"
+        android:fillColor="#FFFFFFFF" />
+    <path
+        android:pathData="M13.65 8.4a1.35 1.35 0 1 0 2.7 0a1.35 1.35 0 1 0 -2.7 0Z"
+        android:fillColor="#FFFFFFFF" />
+    <path
+        android:pathData="M13.65 5.1a1.35 1.35 0 1 0 2.7 0a1.35 1.35 0 1 0 -2.7 0Z"
+        android:fillColor="#FFFFFFFF" />
+    <path
+        android:pathData="M13.65 1.8a1.35 1.35 0 1 0 2.7 0a1.35 1.35 0 1 0 -2.7 0Z"
+        android:fillColor="#FFFFFFFF" />
+</vector>

@@ -1,0 +1,6 @@
+{
+    "type": "signal",
+    "name": "Meter",
+    "summary": "Four cells in a capsule.",
+    "version": 1
+}
