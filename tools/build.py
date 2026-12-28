@@ -84,7 +84,7 @@ def publish(source, stem, suffix):
     return {'name': name, 'sha256': digest, 'size': len(data)}
 
 
-def build_apk(theme, target, meta, work, keys):
+def build_apk(theme, target, meta, work, keys, category=CATEGORY):
     res = theme / target / 'res'
     lint(res)
     package = f'{PREFIX}{theme.name}.{target}'
@@ -96,7 +96,7 @@ def build_apk(theme, target, meta, work, keys):
         f'    android:versionCode="{meta["version"]}"\n'
         f'    android:versionName="{meta["version"]}">\n'
         f'    <overlay android:targetPackage="{TARGETS[target]}"\n'
-        f'        android:category="{CATEGORY}"\n'
+        f'        android:category="{category}"\n'
         '        android:priority="1" />\n'
         f'    <application android:label="{meta["name"]}" android:hasCode="false" />\n'
         '</manifest>\n')
@@ -132,12 +132,28 @@ def main():
                 with tempfile.TemporaryDirectory() as work:
                     entry['files'].append(
                         build_apk(theme, target, meta, pathlib.Path(work), keys))
+        elif meta['type'] in ('signal', 'wifi'):
+            if not theme.name.isalnum() or not theme.name.startswith(meta['type']):
+                raise ValueError(f'bad icon theme id {theme.name}')
+            category = f'android.theme.customization.{meta["type"]}_icon'
+            entry.update(minSdk=MIN_SDK, maxSdk=MAX_SDK)
+            with tempfile.TemporaryDirectory() as work:
+                entry['files'] = [build_apk(theme, 'systemui', meta, pathlib.Path(work), keys,
+                                            category)]
+            entry['preview'] = publish(theme / 'preview.jpg', theme.name + '-preview', '.jpg')
+        elif meta['type'] == 'status':
+            entry['preview'] = publish(theme / 'preview.jpg', theme.name + '-preview', '.jpg')
         elif meta['type'] == 'wallpaper':
             entry['files'] = [publish(theme / 'wallpaper.jpg', theme.name, '.jpg')]
             entry['preview'] = publish(theme / 'preview.jpg', theme.name + '-preview', '.jpg')
         else:
             raise ValueError(f'unknown type {meta["type"]}')
         themes.append(entry)
+
+    ids = {theme['id'] for theme in themes}
+    for theme in themes:
+        if theme['type'] == 'status' and not set(theme['items']) <= ids:
+            raise ValueError(f'status theme {theme["id"]} names a missing theme')
 
     looks = json.loads((ROOT / 'looks.json').read_text())
     known = {theme['id'] for theme in themes}

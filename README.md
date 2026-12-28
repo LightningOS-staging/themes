@@ -1,6 +1,6 @@
 # LightningOS themes
 
-UI styles and wallpapers for the Theme Store in LightningOS. Everything here is drawn by
+UI styles, wallpapers and status bar icons for the Theme Store in LightningOS. Everything here is drawn by
 LightningOS and released under Apache-2.0.
 
 ## Layout
@@ -8,6 +8,8 @@ LightningOS and released under Apache-2.0.
 - `themes/<id>/theme.json` names the theme and gives its type and version
 - `themes/<id>/{android,systemui,settings}/res` holds the overlay resources of a UI style
 - `themes/<id>/wallpaper.jpg` and `preview.jpg` are written by `tools/walls.py`
+- A `signal` or `wifi` theme carries `systemui/res/drawable`; a `status` theme pairs one of each
+- `tools/status/gen.py themes` draws the icon themes from `tools/status/glyphs.py`
 - `looks.json` pairs a style with a wallpaper
 
 ## Release
