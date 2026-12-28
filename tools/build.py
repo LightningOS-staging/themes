@@ -24,8 +24,10 @@ LIFETIME = 400 * 24 * 3600
 FOLDERS = re.compile(r'(values|drawable|color)(-[a-z0-9]+)*')
 CONFIG_NAMES = {'config_dialogCornerRadius', 'config_bottomDialogCornerRadius',
                 'config_buttonCornerRadius', 'config_progressBarCornerRadius',
-                'config_headlineFontFamily', 'config_headlineFontFamilyMedium'}
+                'config_headlineFontFamily', 'config_headlineFontFamilyMedium',
+                'config_bodyFontFamily', 'config_bodyFontFamilyMedium'}
 STRING_NAMES = {'config_headlineFontFamily', 'config_headlineFontFamilyMedium',
+                'config_bodyFontFamily', 'config_bodyFontFamilyMedium', 'lt_font_family',
                 'lt_headline_font_family'}
 
 
